@@ -143,6 +143,8 @@ Il pacchetto completo include i file originali di DDLC: le linee guida di Team S
 
 Se sei un titolare dei diritti e ritieni che questo progetto violi qualcosa, apri una issue: il contenuto verrà rimosso.
 
+Crediti: DarkSyner et al. (Autore della mod originale)
+
 ---
 
 <p align="center"><i>Fatto con cura per chi vuole giocare Amor Fati in italiano.</i></p>
