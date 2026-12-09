@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Doki Doki Amor Fati — Traduzione italiana</title>
+  <desc id="desc">Banner del progetto di traduzione italiana del mod Doki Doki Amor Fati.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#140d17"/>
+      <stop offset="0.55" stop-color="#1d0f1c"/>
+      <stop offset="1" stop-color="#2a0f1a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.45" r="0.65">
+      <stop offset="0" stop-color="#ff8fbf" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ff8fbf" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#glow)"/>
+  <rect x="24" y="24" width="1152" height="312" rx="10" fill="none" stroke="#ff8fbf" stroke-opacity="0.28" stroke-width="1.5"/>
+  <text x="600" y="84" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" letter-spacing="6" fill="#d9a7bd">DOKI DOKI LITERATURE CLUB · FAN MOD</text>
+  <text x="600" y="192" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="92" fill="#fff6e9" letter-spacing="2">Amor Fati</text>
+  <g fill="#ff8fbf" opacity="0.9">
+    <rect x="576" y="218" width="7" height="7" transform="rotate(45 579.5 221.5)"/>
+    <rect x="596" y="218" width="7" height="7" transform="rotate(45 599.5 221.5)"/>
+    <rect x="616" y="218" width="7" height="7" transform="rotate(45 619.5 221.5)"/>
+  </g>
+  <text x="600" y="266" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" letter-spacing="8" fill="#ffb3d1">TRADUZIONE ITALIANA</text>
+  <text x="600" y="316" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17" fill="#c9a9b8">«Voglio imparare a vedere bello ciò che è necessario.»</text>
+</svg>
